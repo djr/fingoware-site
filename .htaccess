@@ -1,0 +1,6 @@
+ErrorDocument 404 /404.html
+
+# Send all plain-HTTP requests to HTTPS.
+RewriteEngine On
+RewriteCond %{HTTPS} !=on
+RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]

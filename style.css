@@ -1,0 +1,49 @@
+body {
+    margin: 0;
+    background: #f8f8f0;
+    color: #222;
+    font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Avenir Next", Avenir, "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+header {
+    background: #46090f;
+    padding: 14px 20px;
+}
+
+header a {
+    color: #fff;
+    text-decoration: none;
+    margin-right: 18px;
+}
+
+header a.site-name {
+    font-weight: 700;
+}
+
+main {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 24px 20px 48px;
+}
+
+h1, h2, h3 {
+    color: #590e11;
+    line-height: 1.25;
+}
+
+a {
+    color: #590e11;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+footer {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 0 20px 32px;
+    color: #777;
+    font-size: 14px;
+}
